@@ -1,7 +1,7 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-11-29T15:39:39Z",
+  "extracted_at": "2026-11-30T19:25:17Z",
   "model_count": 61,
   "specification_counts": {
     "image": 61
@@ -111,6 +111,14 @@
           "list": 0.125,
           "effective": 0.1
         },
+        "imagine-niji8": {
+          "list": 0.0563,
+          "effective": 0.04504
+        },
+        "imagine-niji8-fast": {
+          "list": 0.0688,
+          "effective": 0.05504
+        },
         "imagine-turbo": {
           "list": 0.125,
           "effective": 0.1
@@ -188,16 +196,16 @@
           "effective": 0.1
         },
         "inpaint": {
-          "list": 0.0688,
-          "effective": 0.05504
+          "list": 0,
+          "effective": 0
         },
         "inpaint-fast": {
-          "list": 0.0688,
-          "effective": 0.05504
+          "list": 0,
+          "effective": 0
         },
         "inpaint-turbo": {
-          "list": 0.125,
-          "effective": 0.1
+          "list": 0,
+          "effective": 0
         },
         "low_variation": {
           "list": 0.0688,
