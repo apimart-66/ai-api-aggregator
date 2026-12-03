@@ -1,6 +1,6 @@
 # Unified model catalog
 
-61 models captured from `https://apimart.ai/en/pricing` on 2026-12-02T02:52:03Z.
+57 models captured from `https://apimart.ai/en/pricing` on 2026-12-03T07:40:12Z.
 
 | Model id | Display name | Alias | Modality | Billing unit | Headline |
 | --- | --- | --- | --- | --- | --- |
@@ -22,10 +22,6 @@
 | `gemini-3.1-flash-lite-image-ext` | gemini-3.1-flash-lite-image-ext | nano-banana-2-lite-ext | image | usd_per_image | $0.008 |
 | `gemini-nano-banana-2.1` | Nano Banana 2.1 | $undefined | image | usd_per_million_tokens | — |
 | `gemini-nano-banana-2.1-ext` | gemini-nano-banana-2.1-ext | $undefined | image | usd_per_image | $0.012 |
-| `gpt-image-1` | gpt-image-1 | $undefined | image | usd_per_million_tokens | — |
-| `gpt-image-1-official` | gpt-image-1-official | $undefined | image | usd_per_million_tokens | — |
-| `gpt-image-1.5` | gpt-image-1.5 | $undefined | image | usd_per_million_tokens | — |
-| `gpt-image-1.5-official` | gpt-image-1.5-official | $undefined | image | usd_per_million_tokens | — |
 | `gpt-image-2` | gpt-image-2 | gpt-image-2-ext | image | usd_per_image | $0.0085 |
 | `gpt-image-2-official` | gpt-image-2-official | $undefined | image | usd_per_million_tokens | — |
 | `gpt-image-2.5-ext` | gpt-image-2.5-ext | $undefined | image | usd_per_image | $0.0085 |

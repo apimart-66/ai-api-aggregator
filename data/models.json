@@ -1,10 +1,10 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-02T02:52:03Z",
-  "model_count": 61,
+  "extracted_at": "2026-12-03T07:40:12Z",
+  "model_count": 57,
   "specification_counts": {
-    "image": 61
+    "image": 57
   },
   "models": [
     {
@@ -750,106 +750,6 @@
           "effective": 0.018
         }
       }
-    },
-    {
-      "id": "gpt-image-1",
-      "name": "gpt-image-1",
-      "alias": "$undefined",
-      "specification": "image",
-      "unit": "usd_per_million_tokens",
-      "prices": {
-        "list": {
-          "text_input": 5,
-          "cached_text_input": 1.25,
-          "image_input": 10,
-          "cached_image_input": 2.5,
-          "image_output": 40
-        },
-        "effective": {
-          "text_input": 4,
-          "cached_text_input": 1,
-          "image_input": 8,
-          "cached_image_input": 2,
-          "image_output": 32
-        }
-      },
-      "billing_type": "tiered_token"
-    },
-    {
-      "id": "gpt-image-1-official",
-      "name": "gpt-image-1-official",
-      "alias": "$undefined",
-      "specification": "image",
-      "unit": "usd_per_million_tokens",
-      "prices": {
-        "list": {
-          "text_input": 5,
-          "cached_text_input": 1.25,
-          "image_input": 10,
-          "cached_image_input": 2.5,
-          "image_output": 40
-        },
-        "effective": {
-          "text_input": 4,
-          "cached_text_input": 1,
-          "image_input": 8,
-          "cached_image_input": 2,
-          "image_output": 32
-        }
-      },
-      "billing_type": "tiered_token"
-    },
-    {
-      "id": "gpt-image-1.5",
-      "name": "gpt-image-1.5",
-      "alias": "$undefined",
-      "specification": "image",
-      "unit": "usd_per_million_tokens",
-      "prices": {
-        "list": {
-          "text_input": 5,
-          "cached_text_input": 1.25,
-          "image_input": 8,
-          "cached_image_input": 2,
-          "text_output": 10,
-          "image_output": 32
-        },
-        "effective": {
-          "text_input": 4,
-          "cached_text_input": 1,
-          "image_input": 6.4,
-          "cached_image_input": 1.6,
-          "text_output": 8,
-          "image_output": 25.6
-        }
-      },
-      "billing_type": "tiered_token"
-    },
-    {
-      "id": "gpt-image-1.5-official",
-      "name": "gpt-image-1.5-official",
-      "alias": "$undefined",
-      "specification": "image",
-      "unit": "usd_per_million_tokens",
-      "prices": {
-        "list": {
-          "text_input": 5,
-          "cached_text_input": 1.25,
-          "image_input": 8,
-          "cached_image_input": 2,
-          "text_output": 10,
-          "image_output": 32
-        },
-        "effective": {
-          "text_input": 4,
-          "cached_text_input": 1,
-          "image_input": 6.4,
-          "cached_image_input": 1.6,
-          "text_output": 8,
-          "image_output": 25.6
-        }
-      },
-      "billing_type": "tiered_token"
     },
     {
       "id": "gpt-image-2",
