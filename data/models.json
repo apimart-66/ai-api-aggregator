@@ -1,7 +1,7 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-04T14:58:12Z",
+  "extracted_at": "2026-12-05T15:43:50Z",
   "model_count": 57,
   "specification_counts": {
     "image": 57
@@ -1502,24 +1502,28 @@
       "unit": "usd_per_image",
       "prices": {
         "default": {
-          "list": 0.032,
+          "list": 0.028,
           "effective": 0.028
         },
         "1K": {
-          "list": 0.018,
+          "list": 0.016,
           "effective": 0.016
         },
         "1K-layer": {
-          "list": 0.02,
+          "list": 0.016,
           "effective": 0.016
         },
         "2K": {
-          "list": 0.032,
+          "list": 0.028,
           "effective": 0.028
         },
         "2K-layer": {
-          "list": 0.035,
+          "list": 0.028,
           "effective": 0.028
+        },
+        "4K": {
+          "list": 0.0632,
+          "effective": 0.0632
         }
       }
     },
