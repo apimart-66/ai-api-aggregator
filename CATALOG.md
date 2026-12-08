@@ -1,17 +1,17 @@
 # Unified model catalog
 
-57 models captured from `https://apimart.ai/en/pricing` on 2026-12-07T19:49:37Z.
+57 models captured from `https://apimart.ai/en/pricing` on 2026-12-08T18:40:40Z.
 
 | Model id | Display name | Alias | Modality | Billing unit | Headline |
 | --- | --- | --- | --- | --- | --- |
 | `dall-e-3` | DALL-E 3 | $undefined | image | usd_per_image | $0.032 |
 | `flux-2-flex` | flux-2-flex | $undefined | image | usd_per_image | — |
-| `flux-2-max` | flux-2-max | $undefined | image | usd_per_image | $0.08 |
+| `flux-2-max` | flux-2-max | $undefined | image | usd_per_image | $0.1 |
 | `flux-2-pro` | flux-2-pro | $undefined | image | usd_per_image | — |
-| `flux-3-image` | flux-3-image | $undefined | image | usd_per_image | $0.0384 |
-| `flux-3-image-klein` | flux-3-image-klein | $undefined | image | usd_per_image | $0.0072 |
-| `flux-kontext-max` | flux-kontext-max | $undefined | image | usd_per_image | $0.064 |
-| `flux-kontext-pro` | flux-kontext-pro | $undefined | image | usd_per_image | $0.032 |
+| `flux-3-image` | flux-3-image | $undefined | image | usd_per_image | $0.048 |
+| `flux-3-image-klein` | flux-3-image-klein | $undefined | image | usd_per_image | $0.009 |
+| `flux-kontext-max` | flux-kontext-max | $undefined | image | usd_per_image | $0.08 |
+| `flux-kontext-pro` | flux-kontext-pro | $undefined | image | usd_per_image | $0.04 |
 | `gemini-2.5-flash-image-preview` | Nano Banana | nano-banana-ext | image | usd_per_image | $0.008 |
 | `gemini-2.5-flash-image-preview-official` | gemini-2.5-flash-image-preview-official | nano-banana | image | usd_per_million_tokens | — |
 | `gemini-3-pro-image-preview` | Nano Banana Pro | nano-banana-pro-ext | image | usd_per_image | $0.02 |
@@ -33,7 +33,7 @@
 | `grok-imagine-1.5-apimart` | grok-imagine-1.5-apimart | grok-imagine-1.5-ext | image | usd_per_image | $0.015 |
 | `grok-imagine-1.5-edit-apimart` | grok-imagine-1.5-extï¼grok-imagine-1.5-apimartï¼ | grok-imagine-1.5-edit-ext | image | usd_per_image | $0.015 |
 | `grok-imagine-2.0-ext` | grok-imagine-2.0-ext | $undefined | image | usd_per_image | $0.015 |
-| `grok-imagine-image` | grok-imagine-image | $undefined | image | usd_per_image | $0.016 |
+| `grok-imagine-image` | grok-imagine-image | $undefined | image | usd_per_image | $0.019 |
 | `grok-imagine-image-2.0` | grok-imagine-image-2.0 | $undefined | image | usd_per_image | — |
 | `grok-imagine-image-quality` | grok-imagine-image-quality | $undefined | image | usd_per_image | $0.04 |
 | `hy-image-v3.5-preview` | hy-image-v3.5-preview | $undefined | image | usd_per_image | $0.0192 |

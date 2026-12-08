@@ -1,7 +1,7 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-07T19:49:37Z",
+  "extracted_at": "2026-12-08T18:40:40Z",
   "model_count": 57,
   "specification_counts": {
     "image": 57
@@ -472,20 +472,20 @@
       "unit": "usd_per_image",
       "prices": {
         "1MP": {
-          "list": 0.05,
-          "effective": 0.04
+          "list": 0.0625,
+          "effective": 0.05
         },
         "2MP": {
-          "list": 0.1,
-          "effective": 0.08
+          "list": 0.125,
+          "effective": 0.1
         },
         "3MP": {
-          "list": 0.15,
-          "effective": 0.12
+          "list": 0.1875,
+          "effective": 0.15
         },
         "4MP": {
-          "list": 0.2,
-          "effective": 0.16
+          "list": 0.25,
+          "effective": 0.2
         }
       }
     },
@@ -497,24 +497,24 @@
       "unit": "usd_per_image",
       "prices": {
         "default": {
-          "list": 0.1,
-          "effective": 0.08
+          "list": 0.125,
+          "effective": 0.1
         },
         "1MP": {
-          "list": 0.07,
-          "effective": 0.056
+          "list": 0.0875,
+          "effective": 0.07
         },
         "2MP": {
-          "list": 0.1,
-          "effective": 0.08
+          "list": 0.125,
+          "effective": 0.1
         },
         "3MP": {
-          "list": 0.13,
-          "effective": 0.104
+          "list": 0.1625,
+          "effective": 0.13
         },
         "4MP": {
-          "list": 0.16,
-          "effective": 0.128
+          "list": 0.2,
+          "effective": 0.16
         }
       }
     },
@@ -526,20 +526,20 @@
       "unit": "usd_per_image",
       "prices": {
         "1MP": {
-          "list": 0.03,
-          "effective": 0.024
+          "list": 0.0375,
+          "effective": 0.03
         },
         "2MP": {
-          "list": 0.045,
-          "effective": 0.036
+          "list": 0.05625,
+          "effective": 0.045
         },
         "3MP": {
-          "list": 0.06,
-          "effective": 0.048
-        },
-        "4MP": {
           "list": 0.075,
           "effective": 0.06
+        },
+        "4MP": {
+          "list": 0.09375,
+          "effective": 0.075
         }
       }
     },
@@ -551,28 +551,28 @@
       "unit": "usd_per_image",
       "prices": {
         "default": {
-          "list": 0.048,
-          "effective": 0.0384
+          "list": 0.06,
+          "effective": 0.048
         },
         "1.5K": {
-          "list": 0.07,
-          "effective": 0.056
+          "list": 0.0875,
+          "effective": 0.07
         },
         "1K": {
-          "list": 0.048,
-          "effective": 0.0384
+          "list": 0.06,
+          "effective": 0.048
         },
         "2K": {
-          "list": 0.1,
-          "effective": 0.08
+          "list": 0.125,
+          "effective": 0.1
         },
         "4K": {
-          "list": 0.607,
-          "effective": 0.4856
+          "list": 0.75875,
+          "effective": 0.607
         },
         "768SQ": {
-          "list": 0.041,
-          "effective": 0.0328
+          "list": 0.05125,
+          "effective": 0.041
         }
       }
     },
@@ -584,28 +584,28 @@
       "unit": "usd_per_image",
       "prices": {
         "default": {
-          "list": 0.009,
-          "effective": 0.0072
+          "list": 0.01125,
+          "effective": 0.009
         },
         "1.5K": {
-          "list": 0.011,
-          "effective": 0.0088
+          "list": 0.01375,
+          "effective": 0.011
         },
         "1K": {
-          "list": 0.009,
-          "effective": 0.0072
+          "list": 0.01125,
+          "effective": 0.009
         },
         "2K": {
-          "list": 0.014,
-          "effective": 0.0112
+          "list": 0.0175,
+          "effective": 0.014
         },
         "4K": {
-          "list": 0.036,
-          "effective": 0.0288
+          "list": 0.045,
+          "effective": 0.036
         },
         "768SQ": {
-          "list": 0.008,
-          "effective": 0.0064
+          "list": 0.01,
+          "effective": 0.008
         }
       }
     },
@@ -617,8 +617,8 @@
       "unit": "usd_per_image",
       "prices": {
         "default": {
-          "list": 0.08,
-          "effective": 0.064
+          "list": 0.1,
+          "effective": 0.08
         }
       }
     },
@@ -630,8 +630,8 @@
       "unit": "usd_per_image",
       "prices": {
         "default": {
-          "list": 0.04,
-          "effective": 0.032
+          "list": 0.05,
+          "effective": 0.04
         }
       }
     },
@@ -1017,12 +1017,12 @@
       "unit": "usd_per_image",
       "prices": {
         "1K": {
-          "list": 0.02,
-          "effective": 0.016
+          "list": 0.02375,
+          "effective": 0.019
         },
         "2K": {
-          "list": 0.02,
-          "effective": 0.016
+          "list": 0.02375,
+          "effective": 0.019
         }
       }
     },
@@ -1034,20 +1034,20 @@
       "unit": "usd_per_image",
       "prices": {
         "1K@low": {
-          "list": 0.04,
-          "effective": 0.032
+          "list": 0.0475,
+          "effective": 0.038
         },
         "1K@medium": {
-          "list": 0.06,
-          "effective": 0.048
+          "list": 0.07125,
+          "effective": 0.057
         },
         "2K@low": {
-          "list": 0.06,
-          "effective": 0.048
+          "list": 0.07125,
+          "effective": 0.057
         },
         "2K@medium": {
-          "list": 0.08,
-          "effective": 0.064
+          "list": 0.095,
+          "effective": 0.076
         }
       }
     },
@@ -1063,8 +1063,8 @@
           "effective": 0.04
         },
         "2K": {
-          "list": 0.07,
-          "effective": 0.056
+          "list": 0.07125,
+          "effective": 0.057
         }
       }
     },
