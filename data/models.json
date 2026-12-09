@@ -1,10 +1,10 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-08T18:40:40Z",
-  "model_count": 57,
+  "extracted_at": "2026-12-09T21:14:53Z",
+  "model_count": 58,
   "specification_counts": {
-    "image": 57
+    "image": 58
   },
   "models": [
     {
@@ -398,6 +398,32 @@
     {
       "id": "gemini-nano-banana-2.1",
       "name": "Nano Banana 2.1",
+      "alias": "$undefined",
+      "specification": "image",
+      "unit": "usd_per_million_tokens",
+      "prices": {
+        "list": {
+          "text_input": 1.5,
+          "cached_text_input": 0,
+          "image_input": 1.5,
+          "cached_image_input": 0,
+          "text_output": 7.5,
+          "image_output": 30
+        },
+        "effective": {
+          "text_input": 1.2,
+          "cached_text_input": 0,
+          "image_input": 1.2,
+          "cached_image_input": 0,
+          "text_output": 6,
+          "image_output": 24
+        }
+      },
+      "billing_type": "tiered_token"
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "name": "Nano Banana 3",
       "alias": "$undefined",
       "specification": "image",
       "unit": "usd_per_million_tokens",
