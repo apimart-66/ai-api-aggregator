@@ -1,6 +1,6 @@
 # Unified model catalog
 
-59 models captured from `https://apimart.ai/en/pricing` on 2026-12-10T22:58:23Z.
+58 models captured from `https://apimart.ai/en/pricing` on 2026-12-11T23:40:14Z.
 
 | Model id | Display name | Alias | Modality | Billing unit | Headline |
 | --- | --- | --- | --- | --- | --- |
@@ -38,7 +38,6 @@
 | `grok-imagine-image-2.0` | grok-imagine-image-2.0 | $undefined | image | usd_per_image | — |
 | `grok-imagine-image-quality` | grok-imagine-image-quality | $undefined | image | usd_per_image | $0.04 |
 | `hy-image-v3.5-preview` | hy-image-v3.5-preview | $undefined | image | usd_per_image | $0.0192 |
-| `imagen-4.0-apimart` | imagen-4.0-apimart | $undefined | image | usd_per_image | $0.04 |
 | `kling-v4-image` | kling-v4-image | $undefined | image | usd_per_image | $0.0571 |
 | `kling-v4-long-image` | kling-v4-long-image | $undefined | image | usd_per_image | $0.4286 |
 | `mai-image-2.6` | mai-image-2.6 | $undefined | image | usd_per_million_tokens | — |

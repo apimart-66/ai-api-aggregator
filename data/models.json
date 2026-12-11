@@ -1,10 +1,10 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-10T22:58:23Z",
-  "model_count": 59,
+  "extracted_at": "2026-12-11T23:40:14Z",
+  "model_count": 58,
   "specification_counts": {
-    "image": 59
+    "image": 58
   },
   "models": [
     {
@@ -1116,19 +1116,6 @@
         "4K": {
           "list": 0.032,
           "effective": 0.0256
-        }
-      }
-    },
-    {
-      "id": "imagen-4.0-apimart",
-      "name": "imagen-4.0-apimart",
-      "alias": "$undefined",
-      "specification": "image",
-      "unit": "usd_per_image",
-      "prices": {
-        "default": {
-          "list": 0.05,
-          "effective": 0.04
         }
       }
     },
