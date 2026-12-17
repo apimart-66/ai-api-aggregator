@@ -1,7 +1,7 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-16T17:21:29Z",
+  "extracted_at": "2026-12-17T13:19:59Z",
   "model_count": 58,
   "specification_counts": {
     "image": 58
@@ -1347,14 +1347,18 @@
     },
     {
       "id": "muse-image-ext",
-      "name": "muse-image-ext",
-      "alias": "$undefined",
+      "name": "muse-image-2-ext",
+      "alias": "muse-image-2-ext",
       "specification": "image",
       "unit": "usd_per_image",
       "prices": {
-        "default": {
+        "1K": {
           "list": 0.01,
           "effective": 0.0048
+        },
+        "2K": {
+          "list": 0.009,
+          "effective": 0.0072
         }
       }
     },

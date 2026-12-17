@@ -1,6 +1,6 @@
 # Unified model catalog
 
-58 models captured from `https://apimart.ai/en/pricing` on 2026-12-16T17:21:29Z.
+58 models captured from `https://apimart.ai/en/pricing` on 2026-12-17T13:19:59Z.
 
 | Model id | Display name | Alias | Modality | Billing unit | Headline |
 | --- | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@
 | `midjourney` | Midjourney | $undefined | image | usd_per_call | $0.045 |
 | `minimax-h3-image` | minimax-h3-image | $undefined | image | usd_per_million_tokens | — |
 | `minimax-h3-image-highspeed` | minimax-h3-image-highspeed | $undefined | image | usd_per_million_tokens | — |
-| `muse-image-ext` | muse-image-ext | $undefined | image | usd_per_image | $0.0048 |
+| `muse-image-ext` | muse-image-2-ext | muse-image-2-ext | image | usd_per_image | $0.0048 |
 | `nano-banana-3-ext` | nano-banana-3-ext | gemini-nano-banana-3-ext | image | usd_per_image | $0.012 |
 | `qwen-image-2.0` | qwen-image-2.0 | $undefined | image | usd_per_image | $0.02 |
 | `qwen-image-2.0-pro` | qwen-image-2.0-pro | $undefined | image | usd_per_image | $0.05 |
