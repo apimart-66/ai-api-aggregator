@@ -1,6 +1,6 @@
 # Unified model catalog
 
-58 models captured from `https://apimart.ai/en/pricing` on 2026-12-20T12:31:09Z.
+59 models captured from `https://apimart.ai/en/pricing` on 2026-12-21T15:39:31Z.
 
 | Model id | Display name | Alias | Modality | Billing unit | Headline |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | `flux-2-pro` | flux-2-pro | $undefined | image | usd_per_image | — |
 | `flux-3-image` | flux-3-image | $undefined | image | usd_per_image | $0.048 |
 | `flux-3-image-klein` | flux-3-image-klein | $undefined | image | usd_per_image | $0.009 |
+| `flux-3.1-image` | flux-3.1-image | $undefined | image | usd_per_image | $0.03 |
 | `flux-kontext-max` | flux-kontext-max | $undefined | image | usd_per_image | $0.08 |
 | `flux-kontext-pro` | flux-kontext-pro | $undefined | image | usd_per_image | $0.04 |
 | `gemini-2.5-flash-image-preview` | Nano Banana | nano-banana-ext | image | usd_per_image | $0.008 |

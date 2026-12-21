@@ -1,10 +1,10 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-20T12:31:09Z",
-  "model_count": 58,
+  "extracted_at": "2026-12-21T15:39:31Z",
+  "model_count": 59,
   "specification_counts": {
-    "image": 58
+    "image": 59
   },
   "models": [
     {
@@ -632,6 +632,67 @@
         "768SQ": {
           "list": 0.01,
           "effective": 0.008
+        }
+      }
+    },
+    {
+      "id": "flux-3.1-image",
+      "name": "flux-3.1-image",
+      "alias": "$undefined",
+      "specification": "image",
+      "unit": "usd_per_image",
+      "prices": {
+        "default": {
+          "list": 0.0375,
+          "effective": 0.03
+        },
+        "FAST-12MP": {
+          "list": 0.11125,
+          "effective": 0.089
+        },
+        "FAST-16MP": {
+          "list": 0.1375,
+          "effective": 0.11
+        },
+        "FAST-1MP": {
+          "list": 0.01875,
+          "effective": 0.015
+        },
+        "FAST-2MP": {
+          "list": 0.03,
+          "effective": 0.024
+        },
+        "FAST-4MP": {
+          "list": 0.05,
+          "effective": 0.04
+        },
+        "FAST-8MP": {
+          "list": 0.0825,
+          "effective": 0.066
+        },
+        "QUALITY-12MP": {
+          "list": 0.25375,
+          "effective": 0.203
+        },
+        "QUALITY-16MP": {
+          "list": 0.35,
+          "effective": 0.28
+        },
+        "QUALITY-1MP": {
+          "list": 0.0375,
+          "effective": 0.03
+        },
+        "QUALITY-2MP": {
+          "list": 0.0525,
+          "effective": 0.042
+        },
+        "QUALITY-4MP": {
+          "list": 0.075,
+          "effective": 0.06
+        },
+        "QUALITY-8MP": {
+          "list": 0.1625,
+          "effective": 0.13
         }
       }
     },
