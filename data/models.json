@@ -1,7 +1,7 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-25T13:58:11Z",
+  "extracted_at": "2026-12-26T13:20:32Z",
   "model_count": 59,
   "specification_counts": {
     "image": 59
