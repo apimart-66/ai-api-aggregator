@@ -1,10 +1,10 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-29T15:09:39Z",
-  "model_count": 59,
+  "extracted_at": "2026-12-30T14:29:06Z",
+  "model_count": 60,
   "specification_counts": {
-    "image": 59
+    "image": 60
   },
   "models": [
     {
@@ -1176,6 +1176,43 @@
         "2K": {
           "list": 0.07125,
           "effective": 0.057
+        }
+      }
+    },
+    {
+      "id": "hy-image-v3.5",
+      "name": "hy-image-v3.5",
+      "alias": "$undefined",
+      "specification": "image",
+      "unit": "usd_per_image",
+      "prices": {
+        "default": {
+          "list": 0.03,
+          "effective": 0.024
+        },
+        "1K": {
+          "list": 0.03,
+          "effective": 0.024
+        },
+        "1K-TRANSPARENT": {
+          "list": 0.045,
+          "effective": 0.036
+        },
+        "2K": {
+          "list": 0.04,
+          "effective": 0.032
+        },
+        "2K-TRANSPARENT": {
+          "list": 0.06,
+          "effective": 0.048
+        },
+        "4K": {
+          "list": 0.05375,
+          "effective": 0.043
+        },
+        "4K-TRANSPARENT": {
+          "list": 0.08,
+          "effective": 0.064
         }
       }
     },
