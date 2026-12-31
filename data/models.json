@@ -1,10 +1,10 @@
 {
   "source": "https://apimart.ai/en/pricing",
   "method": "React Server Component payload of the public pricing page (no API key required)",
-  "extracted_at": "2026-12-30T14:29:06Z",
-  "model_count": 60,
+  "extracted_at": "2026-12-31T14:40:31Z",
+  "model_count": 61,
   "specification_counts": {
-    "image": 60
+    "image": 61
   },
   "models": [
     {
@@ -1574,6 +1574,27 @@
         "2K": {
           "list": 0.07,
           "effective": 0.0571432
+        }
+      }
+    },
+    {
+      "id": "qwen-image-3.5",
+      "name": "qwen-image-3.5",
+      "alias": "$undefined",
+      "specification": "image",
+      "unit": "usd_per_image",
+      "prices": {
+        "default": {
+          "list": 0.014706,
+          "effective": 0.0117648
+        },
+        "1K": {
+          "list": 0.014706,
+          "effective": 0.0117648
+        },
+        "2K": {
+          "list": 0.029412,
+          "effective": 0.0235296
         }
       }
     },

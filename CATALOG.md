@@ -1,6 +1,6 @@
 # Unified model catalog
 
-60 models captured from `https://apimart.ai/en/pricing` on 2026-12-30T14:29:06Z.
+61 models captured from `https://apimart.ai/en/pricing` on 2026-12-31T14:40:31Z.
 
 | Model id | Display name | Alias | Modality | Billing unit | Headline |
 | --- | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | `qwen-image-2.0-pro` | qwen-image-2.0-pro | $undefined | image | usd_per_image | $0.05 |
 | `qwen-image-3.0` | qwen-image-3.0 | $undefined | image | usd_per_image | $0.0206 |
 | `qwen-image-3.0-pro` | qwen-image-3.0-pro | $undefined | image | usd_per_image | $0.0286 |
+| `qwen-image-3.5` | qwen-image-3.5 | $undefined | image | usd_per_image | $0.0118 |
 | `seedream-4-0` | seedream-4-0 | $undefined | image | usd_per_image | $0.0195 |
 | `seedream-4-5` | seedream-4-5 | $undefined | image | usd_per_image | $0.026 |
 | `seedream-5-0-flash` | seedream-5-0-flash | $undefined | image | usd_per_image | $0.0144 |
